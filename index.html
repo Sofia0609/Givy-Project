@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- to display correctly on phones and tablets -->
+
+  <title>Givy - Feed</title>
+
+  <link rel="stylesheet" href="givy.css">
+  <!-- For when the CSS is ready -->
+
+</head>
+
+<body>
+
+  <!-- 
+       FULL APP CONTAINER
+       Holds the left menu and the main content side by side.
+   -->
+
+  <div id="app">
+
+
+    <!-- 
+         LEFT SIDEBAR MENU
+         The bar that always stays on the left.
+         The user navigates between pages from here.
+     -->
+
+    <nav id="side-menu">
+
+      <!-- App logo -->
+      <div id="menu-logo">
+        <h2>Givy</h2>
+      </div>
+
+      <!-- Menu options list -->
+      <ul>
+
+        <li>
+          <a href="#">Home</a>
+        </li>
+
+        <li>
+          <a href="#">Search</a>
+        </li>
+
+        <li>
+          <a href="#">Create</a>
+        </li>
+
+        <li>
+          <a href="#">Notifications</a>
+        </li>
+
+        <li>
+          <a href="#">Profile</a>
+        </li>
+
+      </ul>
+
+      <!-- 
+           Current user info at the bottom of the menu.
+           Shows the profile photo and username of whoever is logged in.
+       -->
+      <div id="menu-user">
+        <img src="profile-photo.jpg" alt="Profile photo">
+        <p>@vale_creative</p>
+      </div>
+
+    </nav>
+    <!-- End side-menu -->
+
+
+    <!-- 
+         MAIN CONTENT AREA
+         This is where the feed lives.
+     -->
+
+    <main id="content">
+
+
+      <!-- 
+           PAGE: FEED
+           This is the main screen of the app.
+           It is divided into 3 columns:
+           left: author info, center: video, right: interaction buttons
+       -->
+
+      <section id="page-feed">
+
+
+        <!-- 
+             LEFT COLUMN: AUTHOR INFO
+             Shows a short description of the person
+             whose video is currently on screen.
+         -->
+
+        <div id="author-info">
+
+          <!-- Author profile photo -->
+          <img src="author-photo.jpg" alt="Author photo">
+
+          <!-- Author name and username -->
+          <h3>Author name</h3>
+          <p>@username</p>
+
+          <!-- Short description of who they are -->
+          <p>Short description about who they are and what they teach.</p>
+
+          <!-- What they offer and what they are looking for -->
+          <p>Teaches: Art</p>
+          <p>Wants to learn: Languages</p>
+
+          <!-- Button to see their full profile -->
+          <button>View profile</button>
+
+        </div>
+        <!-- End author-info -->
+
+
+        <!-- 
+             CENTER COLUMN: VIDEO
+             The video the author uploaded to show their talent.
+            
+         -->
+
+        <div id="video-area">
+
+          <!-- 
+               The video player
+              
+           -->
+          <video controls width="100%">
+            <source src="example-video.mp4" type="video/mp4">
+            <!-- source tells the browser which file to play -->
+          </video>
+
+          <!-- Title of the video below the player -->
+          <h3>Video title</h3>
+
+        </div>
+        <!-- End video-area -->
+
+
+        <!-- 
+             RIGHT COLUMN: INTERACTION BUTTONS
+         -->
+
+        <div id="interactions">
+
+          <!-- Like button — the user likes the video -->
+          <button>
+            <span>Like</span>
+            <span>128</span>
+            <!-- 128 is the number of likes, JavaScript will update this -->
+          </button>
+
+          <!-- Comments button — opens the comments section -->
+          <button>
+            <span>Comments</span>
+            <span>34</span>
+            <!-- 34 is the number of comments -->
+          </button>
+
+          <!-- Share button — shares the video -->
+          <button>
+            <span>Share</span>
+          </button>
+
+          <!-- 
+               Swap button — the most important button in Givy.
+               Pressing this sends a swap proposal to the author.
+           -->
+          <button>
+            <span>Swap</span>
+          </button>
+
+        </div>
+        <!-- End interactions -->
+
+
+      </section>
+      <!-- End page-feed -->
+
+
+    </main>
+    <!-- End content -->
+
+
+  </div>
+  <!-- End app -->
+
+
+  <!-- Link to JS -->
+  <script src="givy.js"></script>
+
+
+</body>
+</html>
